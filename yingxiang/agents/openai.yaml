@@ -1,0 +1,4 @@
+interface:
+  display_name: "影像专刊"
+  short_description: "用十四种极简杂志版式制作可编辑 PPT 或离线 HTML 演示"
+  default_prompt: "用 $yingxiang 把我的素材排成一份影像专刊风格的演示文稿，请根据内容选用版式。"
