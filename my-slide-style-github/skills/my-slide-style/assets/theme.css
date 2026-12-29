@@ -1,0 +1,42 @@
+@font-face{font-family:SlideCN;src:local("Source Han Sans CN Normal"),local("SourceHanSansCN-Normal"),local("思源黑体 CN Normal");font-weight:350}
+@font-face{font-family:SlideCN;src:local("Source Han Sans CN Bold"),local("SourceHanSansCN-Bold"),local("思源黑体 CN Bold");font-weight:700}
+.ice{
+  --paper:#FFFFFF;--ink:#101D33;--secondary:#495E79;--blue:#1255EB;--mid:#6798ED;--light:#C1D8FF;--rule:#CEDCF0;--tint:#F6F9FE;
+  font-family:SlideCN,"Source Han Sans CN","思源黑体 CN",sans-serif;font-weight:350;font-synthesis:none;
+  color:var(--ink);background:var(--paper);font-size:24px;line-height:1.66667;
+  width:1920px;height:1080px;position:relative;isolation:isolate;box-sizing:border-box;padding:96px 132px;
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-content:center;
+}
+.ice :is(h1,h2,h3,p,figure){margin:0}
+.ice :is(h1,h2,h3,strong,th,.metric){font-weight:700}
+.ice h1{font-size:72px;line-height:1.18}
+.ice h2{font-size:56px;line-height:1.26}
+.ice .section{font-size:64px;line-height:1.22}
+.ice h3{font-size:32px;line-height:1.35;color:var(--blue)}
+.ice .metric{font-size:60px;line-height:1.15;color:var(--blue)}
+.ice .cluster{display:grid;align-content:start;gap:16px}
+.ice :is(figcaption,.note){font-size:24px;line-height:1.45;color:var(--secondary)}
+.ice figcaption{margin-top:12px}
+.ice table{border-collapse:collapse;font-size:28px;line-height:1.45}
+.ice :is(th,td){text-align:left;border-bottom:1.5px solid var(--rule);padding:16px 0}
+.ice .num{text-align:right;font-variant-numeric:tabular-nums}
+.ice .particles{position:absolute;top:0;right:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.ice img{max-width:100%;height:auto;display:block}
+@media screen and (max-width:700px) and (orientation:portrait){
+.ice:not(.present){width:100%;height:auto;display:flex;flex-direction:column;gap:32px;padding:48px 6vw;font-size:17px}
+.ice:not(.present) :is(h1,.section,.metric){font-size:30px}
+.ice:not(.present) h2{font-size:25px}
+.ice:not(.present) h3{font-size:20px}
+.ice:not(.present) :is(figcaption,.note,table){font-size:16px}
+.ice:not(.present) .particles{display:none}
+}
+
+.ice .headline{position:absolute;left:132px;top:156px;line-height:52px;padding-left:20px;border-left:9px solid var(--blue)}
+.ice .photo,.ice video{aspect-ratio:16/9;object-fit:cover;display:block}
+.ice .vertical{writing-mode:vertical-rl;letter-spacing:18px;line-height:52px;border-top:9px solid var(--blue);padding-top:22px}
+.ice .stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ice .stages.dense>section{padding:36px;background:var(--tint)}
+@media screen and (max-width:700px) and (orientation:portrait){
+.ice:not(.present) .headline{position:static;line-height:1.2;border-width:4px;padding-left:10px}
+.ice:not(.present) .vertical{writing-mode:horizontal-tb;letter-spacing:0;border:none}
+.ice:not(.present) .stages{grid-template-columns:1fr}}

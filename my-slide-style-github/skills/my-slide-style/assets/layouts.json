@@ -1,0 +1,3295 @@
+{
+ "01": {
+  "name": "封面",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     136.0,
+     78.0,
+     5.0
+    ],
+    "fill": "#1455EB"
+   },
+   {
+    "kind": "title",
+    "x": 130.0,
+    "y": 507.0,
+    "size": 72.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 133.0,
+    "y": 584.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#506D90",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 133.0,
+    "y": 638.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#506D90",
+    "anchor": "start"
+   }
+  ]
+ },
+ "02": {
+  "name": "目录",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 855.0,
+    "y": 406.0,
+    "size": 30.0,
+    "face": "Normal",
+    "fill": "#1255EB",
+    "anchor": "end"
+   },
+   {
+    "kind": "emphasis",
+    "x": 955.0,
+    "y": 409.0,
+    "size": 40.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 855.0,
+    "y": 558.0,
+    "size": 30.0,
+    "face": "Normal",
+    "fill": "#1255EB",
+    "anchor": "end"
+   },
+   {
+    "kind": "emphasis",
+    "x": 955.0,
+    "y": 561.0,
+    "size": 40.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 855.0,
+    "y": 710.0,
+    "size": 30.0,
+    "face": "Normal",
+    "fill": "#1255EB",
+    "anchor": "end"
+   },
+   {
+    "kind": "emphasis",
+    "x": 955.0,
+    "y": 713.0,
+    "size": 40.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "03": {
+  "name": "章节 · 拱形粒子",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "emphasis",
+    "x": 133.0,
+    "y": 470.0,
+    "size": 28.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "title",
+    "x": 130.0,
+    "y": 570.0,
+    "size": 64.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "05": {
+  "name": "左文右图",
+  "group": "图文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 559.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 625.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 667.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     956.0,
+     414.0,
+     832.0,
+     468.0
+    ]
+   }
+  ]
+ },
+ "07": {
+  "name": "上文下图",
+  "group": "图文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 512.0,
+    "y": 378.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 782.0,
+    "y": 374.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     512.0,
+     462.0,
+     896.0,
+     504.0
+    ]
+   }
+  ]
+ },
+ "08": {
+  "name": "双图 · 并置",
+  "group": "图文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     132.0,
+     408.0,
+     656.0,
+     369.0
+    ]
+   },
+   {
+    "kind": "photo",
+    "box": [
+     923.0,
+     408.0,
+     656.0,
+     369.0
+    ]
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 851.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 909.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 923.0,
+    "y": 851.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 923.0,
+    "y": 909.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "09": {
+  "name": "双图 · 主次",
+  "group": "图文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     132.0,
+     407.0,
+     800.0,
+     450.0
+    ]
+   },
+   {
+    "kind": "photo",
+    "box": [
+     1032.0,
+     407.0,
+     480.0,
+     270.0
+    ]
+   },
+   {
+    "kind": "emphasis",
+    "x": 1032.0,
+    "y": 766.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1032.0,
+    "y": 831.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1032.0,
+    "y": 873.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "10": {
+  "name": "三图 · 并列",
+  "group": "图文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     132.0,
+     468.0,
+     448.0,
+     252.0
+    ]
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 798.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 864.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     662.0,
+     468.0,
+     448.0,
+     252.0
+    ]
+   },
+   {
+    "kind": "emphasis",
+    "x": 662.0,
+    "y": 798.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 662.0,
+    "y": 864.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "photo",
+    "box": [
+     1192.0,
+     468.0,
+     448.0,
+     252.0
+    ]
+   },
+   {
+    "kind": "emphasis",
+    "x": 1192.0,
+    "y": 798.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1192.0,
+    "y": 864.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "11": {
+  "name": "左侧大图 · 右竖题",
+  "group": "大图",
+  "slots": [
+   {
+    "kind": "photo",
+    "box": [
+     0.0,
+     140.0,
+     1552.0,
+     873.0
+    ]
+   },
+   {
+    "kind": "rect",
+    "box": [
+     1710.0,
+     211.0,
+     52.0,
+     9.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 1736.0,
+    "y": 295.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle",
+    "flow": "vertical",
+    "step": 74
+   }
+  ]
+ },
+ "12": {
+  "name": "右侧大图 · 左竖题",
+  "group": "大图",
+  "slots": [
+   {
+    "kind": "photo",
+    "box": [
+     368.0,
+     140.0,
+     1552.0,
+     873.0
+    ]
+   },
+   {
+    "kind": "rect",
+    "box": [
+     158.0,
+     211.0,
+     52.0,
+     9.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 184.0,
+    "y": 295.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle",
+    "flow": "vertical",
+    "step": 74
+   }
+  ]
+ },
+ "13": {
+  "name": "单栏正文",
+  "group": "正文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 364.0,
+    "y": 421.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 364.0,
+    "y": 500.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 364.0,
+    "y": 542.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 364.0,
+    "y": 650.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 364.0,
+    "y": 692.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "14": {
+  "name": "双栏正文",
+  "group": "正文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 457.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 530.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 572.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 614.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 993.0,
+    "y": 457.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 993.0,
+    "y": 530.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 993.0,
+    "y": 572.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 993.0,
+    "y": 614.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "15": {
+  "name": "分项正文",
+  "group": "正文",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     375.0,
+     1480.0,
+     1.6
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 453.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 620.0,
+    "y": 451.0,
+    "size": 30.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 620.0,
+    "y": 504.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     565.0,
+     1480.0,
+     1.6
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 643.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 620.0,
+    "y": 641.0,
+    "size": 30.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 620.0,
+    "y": 694.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     755.0,
+     1480.0,
+     1.6
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 833.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "emphasis",
+    "x": 620.0,
+    "y": 831.0,
+    "size": 30.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 620.0,
+    "y": 884.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "16": {
+  "name": "章节 · 下弧粒子",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "emphasis",
+    "x": 133.0,
+    "y": 470.0,
+    "size": 28.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "title",
+    "x": 130.0,
+    "y": 570.0,
+    "size": 64.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "17": {
+  "name": "三阶段",
+  "group": "流程",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     373.0,
+     520.0,
+     1.6
+    ],
+    "fill": "#C6D7EA"
+   },
+   {
+    "kind": "emphasis",
+    "x": 132.0,
+    "y": 443.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 132.0,
+    "y": 501.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     700.0,
+     373.0,
+     520.0,
+     1.6
+    ],
+    "fill": "#C6D7EA"
+   },
+   {
+    "kind": "emphasis",
+    "x": 700.0,
+    "y": 443.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 700.0,
+    "y": 501.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     1268.0,
+     373.0,
+     520.0,
+     1.6
+    ],
+    "fill": "#C6D7EA"
+   },
+   {
+    "kind": "emphasis",
+    "x": 1268.0,
+    "y": 443.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1268.0,
+    "y": 501.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "18": {
+  "name": "六阶段",
+  "group": "流程",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     300.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 168.0,
+    "y": 365.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 168.0,
+    "y": 417.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     692.0,
+     300.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 728.0,
+    "y": 365.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 728.0,
+    "y": 417.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     1252.0,
+     300.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 1288.0,
+    "y": 365.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1288.0,
+    "y": 417.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     628.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 168.0,
+    "y": 693.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 168.0,
+    "y": 745.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     692.0,
+     628.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 728.0,
+    "y": 693.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 728.0,
+    "y": 745.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     1252.0,
+     628.0,
+     536.0,
+     304.0
+    ],
+    "fill": "#F6F9FE"
+   },
+   {
+    "kind": "emphasis",
+    "x": 1288.0,
+    "y": 693.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1288.0,
+    "y": 745.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "19": {
+  "name": "响应曲线",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     786.188,
+     1371.168,
+     1.159
+    ],
+    "fill": "#D5E2F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 894.9,
+    "y": 385.44,
+    "size": 19.87,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 777.01,
+    "y": 893.83,
+    "size": 21.53,
+    "face": "Normal",
+    "fill": "#506D90",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     937.644,
+     883.892,
+     39.744,
+     4.14
+    ],
+    "fill": "#245CC5"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 990.64,
+    "y": 893.83,
+    "size": 21.53,
+    "face": "Normal",
+    "fill": "#245CC5",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1585.97,
+    "y": 827.59,
+    "size": 19.87,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     214.8,
+     376.19,
+     1371.168,
+     410
+    ]
+   }
+  ]
+ },
+ "20": {
+  "name": "饼状图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 691.02,
+    "y": 555.0,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "white",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 479.0,
+    "y": 767.02,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 370.98,
+    "y": 555.0,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 479.0,
+    "y": 446.98,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 179.0,
+    "y": 922.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 388.0,
+    "y": 922.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 597.0,
+    "y": 922.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 806.0,
+    "y": 922.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1090.0,
+    "y": 476.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1090.0,
+    "y": 547.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1090.0,
+    "y": 589.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1090.0,
+    "y": 707.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1090.0,
+    "y": 777.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     288.9,
+     355.9,
+     484.2,
+     484.2
+    ]
+   }
+  ]
+ },
+ "21": {
+  "name": "环形图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "title",
+    "x": 537.5,
+    "y": 628.2,
+    "size": 57.6,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     987.0,
+     427.5,
+     718.2,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1032.0,
+    "y": 502.2,
+    "size": 27.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1446.0,
+    "y": 502.2,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1705.2,
+    "y": 502.2,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     987.0,
+     552.6,
+     718.2,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1032.0,
+    "y": 627.3,
+    "size": 27.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1446.0,
+    "y": 627.3,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1705.2,
+    "y": 627.3,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     987.0,
+     677.7,
+     718.2,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1032.0,
+    "y": 752.4,
+    "size": 27.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1446.0,
+    "y": 752.4,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1705.2,
+    "y": 752.4,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     987.0,
+     802.8,
+     718.2,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 987.0,
+    "y": 895.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     293.6,
+     368.1,
+     487.8,
+     487.8
+    ]
+   }
+  ]
+ },
+ "22": {
+  "name": "柱状图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 303.9,
+    "y": 354.8,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     817.4,
+     1332.0,
+     1.35
+    ],
+    "fill": "#A5B8CF"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 825.5,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     713.0,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 721.1,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     608.6,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 616.7,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     504.2,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 512.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     399.8,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 407.9,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 399.04,
+    "y": 707.53,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 399.04,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 589.33,
+    "y": 607.3,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 589.33,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 779.61,
+    "y": 498.73,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 779.61,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 969.9,
+    "y": 398.5,
+    "size": 23.4,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 969.9,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1160.19,
+    "y": 511.26,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1160.19,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1350.47,
+    "y": 615.66,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1350.47,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1540.76,
+    "y": 703.35,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1540.76,
+    "y": 866.0,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     303.9,
+     399.8,
+     1332,
+     417.6
+    ]
+   }
+  ]
+ },
+ "23": {
+  "name": "分组柱状图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 303.9,
+    "y": 354.8,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     817.4,
+     1332.0,
+     1.35
+    ],
+    "fill": "#A5B8CF"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 825.5,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     713.0,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 721.1,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     608.6,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 616.7,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     504.2,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 512.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     399.8,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 407.9,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 430.8,
+    "y": 429.54,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 510.0,
+    "y": 483.82,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 470.4,
+    "y": 863.3,
+    "size": 22.5,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 763.8,
+    "y": 479.65,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 843.0,
+    "y": 554.82,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 803.4,
+    "y": 863.3,
+    "size": 22.5,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1096.8,
+    "y": 517.23,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 613.28,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1136.4,
+    "y": 863.3,
+    "size": 22.5,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1429.8,
+    "y": 575.7,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1509.0,
+    "y": 675.92,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1469.4,
+    "y": 863.3,
+    "size": 22.5,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 821.4,
+    "y": 946.1,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1055.4,
+    "y": 946.1,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     303.9,
+     399.8,
+     1332,
+     417.6
+    ]
+   }
+  ]
+ },
+ "24": {
+  "name": "双折线图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 303.9,
+    "y": 354.8,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     817.4,
+     1332.0,
+     1.35
+    ],
+    "fill": "#A5B8CF"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 825.5,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     713.0,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 721.1,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     608.6,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 616.7,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     504.2,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 512.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     303.9,
+     399.8,
+     1332.0,
+     1.35
+    ],
+    "fill": "#DCE6F2"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 274.2,
+    "y": 407.9,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 303.9,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 437.1,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 570.3,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 703.5,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 836.7,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 969.9,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1103.1,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1236.3,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1369.5,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1502.7,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1635.9,
+    "y": 863.3,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 837.6,
+    "y": 948.8,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     1003.2,
+     939.8,
+     46.8,
+     3.6
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1067.1,
+    "y": 948.8,
+    "size": 21.6,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     303.9,
+     399.8,
+     1332,
+     417.6
+    ]
+   }
+  ]
+ },
+ "25": {
+  "name": "横向条形图",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1788.0,
+    "y": 199.0,
+    "size": 24.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "end"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 214.8,
+    "y": 440.3,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1554.0,
+    "y": 439.4,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 214.8,
+    "y": 547.4,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1297.5,
+    "y": 546.5,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 214.8,
+    "y": 654.5,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1169.25,
+    "y": 653.6,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 214.8,
+    "y": 761.6,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 912.75,
+    "y": 760.7,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 214.8,
+    "y": 868.7,
+    "size": 25.2,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 784.5,
+    "y": 867.8,
+    "size": 23.4,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "plot",
+    "box": [
+     496.5,
+     411.5,
+     1026,
+     466.2
+    ]
+   }
+  ]
+ },
+ "26": {
+  "name": "章节 · 侧向粒子",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "emphasis",
+    "x": 133.0,
+    "y": 470.0,
+    "size": 28.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "title",
+    "x": 130.0,
+    "y": 570.0,
+    "size": 64.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "27": {
+  "name": "横向时间轴",
+  "group": "流程",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     554.0,
+     1656.0,
+     2.0
+    ],
+    "fill": "#A8C2E3"
+   },
+   {
+    "kind": "body",
+    "x": 246.0,
+    "y": 481.0,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "dot",
+    "x": 246.0,
+    "y": 555.0,
+    "radius": 11.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 246.0,
+    "y": 656.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 246.0,
+    "y": 718.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 602.0,
+    "y": 481.0,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "dot",
+    "x": 602.0,
+    "y": 555.0,
+    "radius": 11.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 602.0,
+    "y": 656.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 602.0,
+    "y": 718.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 958.0,
+    "y": 481.0,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "dot",
+    "x": 958.0,
+    "y": 555.0,
+    "radius": 11.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 958.0,
+    "y": 656.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 958.0,
+    "y": 718.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 1314.0,
+    "y": 481.0,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "dot",
+    "x": 1314.0,
+    "y": 555.0,
+    "radius": 11.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 1314.0,
+    "y": 656.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 1314.0,
+    "y": 718.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 1670.0,
+    "y": 481.0,
+    "size": 27.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "middle"
+   },
+   {
+    "kind": "dot",
+    "x": 1670.0,
+    "y": 555.0,
+    "radius": 11.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 1670.0,
+    "y": 656.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "middle"
+   },
+   {
+    "kind": "body",
+    "x": 1670.0,
+    "y": 718.0,
+    "size": 25.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "middle"
+   }
+  ]
+ },
+ "28": {
+  "name": "纵向时间轴",
+  "group": "流程",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 219.0,
+    "y": 353.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "dot",
+    "x": 496.0,
+    "y": 342.0,
+    "radius": 10.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 603.0,
+    "y": 354.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1115.0,
+    "y": 352.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 219.0,
+    "y": 490.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "dot",
+    "x": 496.0,
+    "y": 479.0,
+    "radius": 10.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 603.0,
+    "y": 491.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1115.0,
+    "y": 489.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 219.0,
+    "y": 627.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "dot",
+    "x": 496.0,
+    "y": 616.0,
+    "radius": 10.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 603.0,
+    "y": 628.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1115.0,
+    "y": 626.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 219.0,
+    "y": 764.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "dot",
+    "x": 496.0,
+    "y": 753.0,
+    "radius": 10.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 603.0,
+    "y": 765.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1115.0,
+    "y": 763.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 219.0,
+    "y": 901.0,
+    "size": 32.0,
+    "face": "Normal",
+    "fill": "#495E79",
+    "anchor": "start"
+   },
+   {
+    "kind": "dot",
+    "x": 496.0,
+    "y": 890.0,
+    "radius": 10.0,
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "emphasis",
+    "x": 603.0,
+    "y": 902.0,
+    "size": 32.0,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "body",
+    "x": 1115.0,
+    "y": 900.0,
+    "size": 26.0,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ },
+ "29": {
+  "name": "对比表格",
+  "group": "图表",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     387.2,
+     1490.4,
+     2.7
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 234.6,
+    "y": 453.8,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 627.0,
+    "y": 453.8,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 453.8,
+    "size": 28.8,
+    "face": "Bold",
+    "fill": "#1255EB",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     497.0,
+     1490.4,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 234.6,
+    "y": 563.6,
+    "size": 24.3,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 627.0,
+    "y": 563.6,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 563.6,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     606.8,
+     1490.4,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 234.6,
+    "y": 673.4,
+    "size": 24.3,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 627.0,
+    "y": 673.4,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 673.4,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     716.6,
+     1490.4,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 234.6,
+    "y": 783.2,
+    "size": 24.3,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 627.0,
+    "y": 783.2,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 783.2,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     826.4,
+     1490.4,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 234.6,
+    "y": 893.0,
+    "size": 24.3,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 627.0,
+    "y": 893.0,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "data-or-caption",
+    "x": 1176.0,
+    "y": 893.0,
+    "size": 24.3,
+    "face": "Normal",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "rect",
+    "box": [
+     214.8,
+     936.2,
+     1490.4,
+     1.44
+    ],
+    "fill": "#CEDCF0"
+   }
+  ]
+ },
+ "30": {
+  "name": "视频播放",
+  "group": "视频",
+  "slots": [
+   {
+    "kind": "rect",
+    "box": [
+     132.0,
+     156.0,
+     9.0,
+     52.0
+    ],
+    "fill": "#1255EB"
+   },
+   {
+    "kind": "title",
+    "x": 161.0,
+    "y": 203.0,
+    "size": 56.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   },
+   {
+    "kind": "video",
+    "box": [
+     368,
+     278,
+     1184,
+     666
+    ]
+   }
+  ]
+ },
+ "31": {
+  "name": "感谢页",
+  "group": "结构",
+  "slots": [
+   {
+    "kind": "title",
+    "x": 130.0,
+    "y": 556.0,
+    "size": 68.0,
+    "face": "Bold",
+    "fill": "#101D33",
+    "anchor": "start"
+   }
+  ]
+ }
+}

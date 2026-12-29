@@ -1,0 +1,9 @@
+{
+  "brand": "形态研究", "category": "生成图形", "title": "粒子的方向",
+  "intro": "沿两条不同的曲线排列蓝色微粒。", "action": "查看两种曲线",
+  "heading": "曲线对照", "galleryLabel": "形态",
+  "items": [
+    {"image":"arch.svg","alt":"蓝色点阵沿拱形展开","label":"拱形","text":"波峰靠上，底部留白。"},
+    {"image":"arc.svg","alt":"细密粒子沿下弧排列","label":"下弧","text":"弧线向下延伸，重心随之降低。"}
+  ]
+}
