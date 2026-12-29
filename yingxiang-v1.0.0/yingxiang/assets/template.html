@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<style>
+@font-face{font-family:Hei;src:url(data:font/otf;base64,{{hei}}) format('opentype');font-weight:400;font-display:swap}
+@font-face{font-family:Song;src:url(data:font/otf;base64,{{song}}) format('opentype');font-weight:400;font-display:swap}
+*{box-sizing:border-box;font-synthesis:none}body{background:#e8e8e6;color:#151515;font:400 14px/1.55 Hei,sans-serif;margin:0}h1,h2,h3,p,figure,section,blockquote{margin:0;font-weight:400}img{display:block;object-fit:cover;width:100%;height:100%}main{display:grid;gap:2vw;grid-template-columns:1fr 1fr;width:min(95%,1920px);margin:0 auto;padding:2.4vw 0 4vw}article{position:relative;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:#fff;cursor:zoom-in;min-width:0}body.read{height:100dvh;display:grid;align-content:center}body.read main{display:block;width:min(97vw, (100dvh - 76px)*16/9,2100px);padding:0}body.read article{display:none;cursor:default}body.read article.show{display:block}
+nav{margin:0 auto;width:min(95%,1920px);display:flex;align-items:center;justify-content:space-between;height:60px;color:#383838;gap:16px}body.read nav{width:min(97vw, (100dvh - 76px)*16/9,2100px)}body:not(.read) nav{border-bottom:1px solid #c2c2c0}.read nav .caption{visibility:hidden}nav div{display:flex;gap:19px;align-items:center}nav .caption{font:16px Song,serif;letter-spacing:.06em}button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:5px 0}button:hover{text-decoration:underline;text-underline-offset:5px}button:disabled{opacity:.25;text-decoration:none;cursor:default}button:focus-visible,article:focus-visible{outline:2px solid #333;outline-offset:2px}.read .hint,body:not(.read) #pager{display:none}dialog{width:min(92%,640px);max-height:84vh;background:white;color:#151515;border:none;padding:28px 36px}dialog::backdrop{background:#0008}dialog h2{font:23px Song;margin:16px 0}dialog p{margin:12px 0}dialog a{color:inherit}dialog pre{font:12px Hei;white-space:pre-wrap}dialog button{float:right}dialog details{margin:1em 0}summary{cursor:pointer}
+/* 1280 × 720 设计坐标。排版单位随每一张纸的宽度等比例缩放。 */
+.paper{position:absolute;inset:0;--margin:9.375cqw;--gutter:3.125cqw;--unit:0.625cqw;--row:2.5cqw;--rule:max(.55px,.055cqw);--hei:Hei,sans-serif;--song:Song,serif;font:400 1.5625cqw/1.6 var(--song);color:#171717;background:#fff}
+.paper h2{font:400 3.046875cqw/4.375cqw var(--song);letter-spacing:.05em}
+.paper h3{font:400 1.5625cqw/2.5cqw var(--hei)}
+.paper .note,.paper figcaption{font:400 1.25cqw/1.875cqw var(--hei);color:#484848}
+.paper .lead{font:400 1.5625cqw/2.5cqw var(--hei)}
+.paper .bodytext{text-align:justify;text-justify:inter-ideograph;line-break:strict;overflow-wrap:break-word}
+.paper .bodytext p+p{text-indent:2em}
+.heading,.center{text-align:center}
+.eng{font-family:var(--song);font-size:1.25cqw;line-height:1.875cqw;letter-spacing:.055em}
+.paper .heading{position:absolute;left:var(--margin);right:var(--margin)}
+.paper .heading .lead{margin-top:1.25cqw}
+.cover .center{position:absolute;top:3.90625cqw;left:0;right:0}
+.cover h1{font:400 3.125cqw/4.375cqw var(--song);letter-spacing:.21em;padding-left:.21em}
+.cover .eng{display:block;margin-top:0.3125cqw;letter-spacing:.1em}
+.cover figure{position:absolute;top:13.125cqw;left:23.4375cqw;width:53.125cqw;height:35cqw}
+.cover .issue{position:absolute;top:50.3125cqw;width:100%;text-align:center;font:400 1.171875cqw/1.875cqw var(--hei);letter-spacing:.12em}
+.essay .heading{top:11.875cqw}
+.essay .eng{margin-top:0.625cqw;font-size:1.328125cqw}
+.essay .pair{position:absolute;top:25cqw;left:var(--margin);right:var(--margin);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gutter)}
+.essay .bodytext{line-height:2.8125cqw}
+.plate figure{position:absolute;top:4.6875cqw;left:12.5cqw;width:75cqw}
+.plate img{height:42.1875cqw}
+.plate figcaption{margin-top:1.25cqw;text-align:center;font:400 1.328125cqw/1.875cqw var(--song);color:#232323}
+.study figure{position:absolute;right:var(--margin);top:9.375cqw;width:53.125cqw}
+.study img{height:35.46875cqw}
+.study .toptext{position:absolute;left:var(--margin);top:13.125cqw;width:25cqw}
+.study h2{font-size:2.5cqw;line-height:3.75cqw;margin-bottom:2.5cqw}
+.study .bodytext{line-height:2.5cqw}
+.study .note{margin-top:2.5cqw}
+.report .heading{top:8.125cqw}
+.report .matrix{position:absolute;top:20.625cqw;left:var(--margin);right:var(--margin)}
+.report table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:right;font:400 1.5625cqw/2.5cqw var(--hei);font-variant-numeric:tabular-nums}
+.report th,.report td{padding:0;font-weight:400;height:4.375cqw;border-bottom:var(--rule) solid #adadad;vertical-align:middle}
+.report th{border-top:max(.85px,.09cqw) solid #222;height:3.75cqw;font-size:1.25cqw;color:#333;border-bottom-color:#777}
+.report tr>*:first-child{text-align:left;width:25%}
+.report tbody tr:last-child td{border-color:#727272}
+.report tfoot td{border-bottom:max(.85px,.09cqw) solid #222}
+.report .note{margin-top:1.25cqw;font-size:1.171875cqw;color:#555}
+.feature{display:grid;grid-template-columns:39.0625cqw 31.25cqw;column-gap:7.8125cqw;align-items:center;padding:0 9.375cqw}
+.feature figure{width:39.0625cqw;height:39.0625cqw}
+.feature h2{font-size:2.5cqw;line-height:3.75cqw;letter-spacing:.04em}
+.feature section{padding-bottom:1.25cqw}
+.feature p{margin-top:2.1875cqw;line-height:2.8125cqw;text-align:justify}
+.plan{display:flex;align-items:center;flex-direction:column;justify-content:center;padding-bottom:2.5cqw}
+.plan h2{margin-bottom:5cqw}
+.plan dl{margin:0;display:grid;grid-template-columns:11.25cqw auto;row-gap:2.5cqw;align-items:baseline}
+.plan dt{font:400 1.25cqw/2.5cqw var(--hei);color:#545454}
+.plan dd{margin:0;line-height:2.5cqw}
+.seascape figure{position:absolute;inset:0}
+.seascape h2{position:absolute;top:15cqw;width:100%;font-size:2.65625cqw;text-align:center;letter-spacing:.12em;padding-left:.12em}
+.paired{display:grid;place-content:center;gap:2.5cqw;grid-template-columns:39.0625cqw 39.0625cqw;column-gap:3.125cqw}
+.paired figure{height:39.0625cqw}
+.paired p{text-align:center;grid-column:1/-1;font-size:1.40625cqw;letter-spacing:.025em}
+.series{display:grid;grid-template-columns:repeat(3,25cqw);gap:3.125cqw;place-content:center;padding-bottom:0.625cqw}
+.series h2{grid-column:1/-1;text-align:center;font-size:2.5cqw;line-height:3.75cqw;margin-bottom:0.625cqw}
+.series figure{height:28.125cqw;overflow:hidden}
+.series img{object-fit:cover}
+.pull{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-bottom:1.875cqw}
+.pull blockquote{font:400 2.5cqw/4.6875cqw var(--song);letter-spacing:.045em}
+.pull p{margin-top:3.125cqw;font:400 1.25cqw/1.875cqw var(--hei);color:#555;letter-spacing:.12em}
+.book{display:grid;grid-template-columns:60.9375cqw 29.6875cqw;align-items:center;padding:0 4.6875cqw}
+.book figure{height:40.625cqw;overflow:hidden}
+.book img{object-fit:cover;object-position:center}
+.book section{text-align:center}
+.book h2{font-size:2.34375cqw;line-height:3.4375cqw}
+.book p{margin-top:1.875cqw;font-size:1.40625cqw;line-height:2.5cqw}
+.outputs{display:grid;grid-template-columns:25cqw 46.09375cqw;column-gap:6.25cqw;align-content:center;justify-content:center;padding-bottom:1.25cqw}
+.outputs h2{font-size:2.8125cqw;line-height:3.75cqw}
+.outputs dl{margin:0}
+.outputs dl>div{display:grid;grid-template-columns:12.03125cqw 1fr;padding:2.03125cqw 0;align-items:baseline;border-top:var(--rule) solid #aaa;line-height:2.5cqw}
+.outputs dl>div:first-child{padding-top:0.625cqw;border-top:none}
+.outputs dt{font:400 1.40625cqw/2.5cqw Hei,sans-serif}
+.outputs dd{margin:0}
+.end figure{position:absolute;width:25cqw;height:25cqw;top:8.125cqw;left:37.5cqw;overflow:hidden}
+.end .center{position:absolute;top:36.25cqw;left:0;right:0}
+.end h2{font-size:2.4414063cqw;line-height:3.75cqw}
+.end .lead{margin-top:1.25cqw;font-size:1.40625cqw;line-height:2.5cqw}
+nav .caption{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:32vw}.report th:first-child,.report td:first-child{width:auto}.feature section,.book section{min-width:0}.paper :is(.bodytext,dd,.note,figcaption){overflow-wrap:anywhere}.plan dd{max-width:65cqw}.paper .light{color:#fff}.paper .compact{letter-spacing:0;padding-left:0}
+@media(max-width:830px){body:not(.read) main{grid-template-columns:1fr;gap:3vw}nav .hint,nav .caption{display:none}nav{font-size:13px;height:48px}nav div{gap:13px}body.read main,body.read nav{width:min(98vw,(100dvh - 54px)*16/9)}body.read nav{padding:0 1vw}body:not(.read) nav .caption{display:block;font-size:14px}body.read nav div:first-child{display:none}body.read nav div{gap:9px}body.read nav{font-size:12px}body:not(.read) nav div:first-child{display:flex}@media(max-width:430px){body:not(.read) nav div:first-child{display:none}body:not(.read) nav{justify-content:center}}}
+@page{size: 13.333333in 7.5in;margin:0}
+@media print{html,body,body.read,body.read main,main{background:white;display:block;width:100%;height:auto;margin:0;padding:0}nav,dialog{display:none!important}article,body.read article{display:block!important;width:100%;break-after:page;break-inside:avoid;outline:0!important}article:last-child{break-after:auto}}
+</style></head><body>
+<nav aria-label="阅读控制"><div><span class="caption">{{title}}</span></div><span class="hint">点击任意页面放大阅读</span><div id="pager"><button id="prev">上一页</button><button id="next">下一页</button></div><div><button id="mode">逐页看</button><button id="fonts">字体说明</button></div></nav>
+<main>
+{{articles}}
+</main>
+<dialog><button id="close">关闭</button><h2>字体与阅读</h2>
+<p>全刊使用两款常规字重，均已嵌入本页。标题、叙事正文和英文刊名用思源宋体 CN，导语、栏题、表格正文和注释用思源黑体 CN。两款字体都可以直接从本页保存，供制作 PPT 时使用。</p>
+<p><a id="sansget" download="SourceHanSansCN-Regular.otf">下载思源黑体 CN</a>　　 <a id="serifget" download="SourceHanSerifCN-Regular.otf">下载思源宋体 CN</a></p>
+<p>两款字体均由 Adobe 以 SIL Open Font License 1.1 授权。若一并分发字体，请保留版权声明和许可文本。</p>
+<p>使用方向键翻页，按 Esc 返回总览。通过浏览器打印可以将全部页面另存为 PDF。</p>
+<details><summary>思源黑体 CN　2.005　许可全文</summary><pre>{{sanslicense}}</pre></details>
+<details><summary>思源宋体 CN　2.003　许可全文</summary><pre>© 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+{{seriflicense}}</pre></details></dialog>
+<script>
+const $=s=>document.querySelector(s),pages=[...document.querySelectorAll('article')],dlg=$('dialog');
+let at=0,start=0,scrolled=0;
+const reading=()=>document.body.classList.contains('read');
+function view(i){
+ if(i<0||i>=pages.length)return;
+ if(!reading())scrolled=window.scrollY;
+ at=i;document.body.classList.add('read');
+ pages.forEach((p,n)=>{p.classList.toggle('show',n===i);p.tabIndex=-1});
+ $('#mode').textContent='总览';$('#prev').disabled=i===0;$('#next').disabled=i===pages.length-1;
+}
+function overview(){document.body.classList.remove('read');pages.forEach(p=>p.tabIndex=0);$('#mode').textContent='逐页看';window.scrollTo(0,scrolled)}
+pages.forEach((p,i)=>{p.tabIndex=0;p.onclick=()=>{if(!reading())view(i)};p.onkeydown=e=>{if(!reading()&&['Enter',' '].includes(e.key)){e.preventDefault();view(i)}}});
+$('#mode').onclick=()=>reading()?overview():view(at);$('#prev').onclick=()=>view(at-1);$('#next').onclick=()=>view(at+1);
+$('#fonts').onclick=()=>{dlg.showModal();[...document.styleSheets[0].cssRules].slice(0,2).forEach((r,i)=>{const a=$(i?'#serifget':'#sansget');if(!a.href)a.href=r.style.src.match(/data:[^"')]+/)[0]})};$('#close').onclick=()=>dlg.close();
+document.addEventListener('keydown',e=>{if(dlg.open||!reading())return;if(e.key==='Escape')overview();if(e.key==='ArrowRight'||e.key==='PageDown')view(at+1);if(e.key==='ArrowLeft'||e.key==='PageUp')view(at-1);if(e.key==='Home')view(0);if(e.key==='End')view(pages.length-1)});
+document.addEventListener('touchstart',e=>start=e.touches[0].clientX,{passive:true});document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-start;if(!dlg.open&&reading()&&Math.abs(dx)>55)view(at-Math.sign(dx))},{passive:true});
+</script></body></html>
